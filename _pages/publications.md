@@ -132,7 +132,7 @@ author_profile: true
     <span class="publication-venue"><i><a href="https://ictai.computer.org/2026/">The 38th IEEE International Conference on Tools with Artificial Intelligence (ICTAI)</a></i></span>
   </li>
   <li>
-    <span class="publication-title">The Type Theory of Stationary MDPs: Rare Events and Uncertainty Quantification</span>
+    <span class="publication-title"><a href="https://openreview.net/pdf?id=X92FFAYPKL">The Type Theory of Stationary MDPs: Rare Events and Uncertainty Quantification</a></span>
     <span class="publication-authors"><a href="https://ibanerj750.github.io/">Imon Banerjee</a>, Sayak Chakrabarty, <a href="https://www.linkedin.com/in/ramkrishna-jyoti-samanta-84681a210/">Ramkrishna Jyoti Samanta</a>, <a href="https://scholar.google.com/citations?user=fdyRnbgAAAAJ&amp;hl=en">Riddhiman Bhattacharya</a></span>
     <span class="publication-venue"><i>The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS)</i></span>
   </li>
