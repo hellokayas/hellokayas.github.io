@@ -16,7 +16,7 @@ Full Time Work Experience
 Education
 ======
 * Ph.D in Computer Science, [Northwestern University](https://www.mccormick.northwestern.edu/computer-science/), 2021-2026
-  * Thesis: Machine Learning Applications in Material Sciences: Prediction, Explainability, and Automation - [Slides](https://docs.google.com/presentation/d/1FG9sq-ee2STZMQ0aJRGK1n9xbtqMv4hH/edit?usp=sharing&ouid=116938262836344448183&rtpof=true&sd=true)
+  * [Thesis](https://www.proquest.com/openview/65c1c4c2888189e2f710160f123d2c6e/1?pq-origsite=gscholar&cbl=18750&diss=y): Machine Learning Applications in Material Sciences: Prediction, Explainability, and Automation - [Slides](https://docs.google.com/presentation/d/1FG9sq-ee2STZMQ0aJRGK1n9xbtqMv4hH/edit?usp=sharing&ouid=116938262836344448183&rtpof=true&sd=true)
   * Advisers: [Prof. Alok Choudhary](https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/choudhary-alok.html) and [Prof. Ankit Agrawal](https://eecs.northwestern.edu/~ankitag/); [Photo](https://drive.google.com/file/d/1oxIR_IPvvzFrBAe1TGFZbKqsD-Mqr78f/view?usp=sharing)
 * Masters in Computer Science, [Northwestern University](https://www.mccormick.northwestern.edu/computer-science/), 2021- 2023
 * Masters of Mathematics(MMath), [Indian Statistical Institute](https://www.isical.ac.in/content/statistics-mathematics), 2020
