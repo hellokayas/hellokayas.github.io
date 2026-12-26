@@ -103,9 +103,18 @@ author_profile: true
   </li>
 </ol>
 
-<h2>2026</h2>
+<h2>2027</h2>
 
 <ol start="3">
+  <li>
+    <span class="publication-title">Beyond Dense Attention: Probabilistic Hyperedge Masks and Geometry-Mixed Manifold Attention for Sequential Recommendation</span>
+    <span class="publication-authors">Sayak Chakrabarty, <a href="https://souradipp76.github.io/">Souradip Pal</a>, <a href="https://ibanerj750.github.io/">Imon Banerjee</a></span>
+    <span class="publication-venue"><i><a href="https://icpram.scitevents.org/Home.aspx">16th International Conference on Pattern Recognition Applications and Methods (ICPRAM)</a></i></span>
+  </li>
+
+<h2>2026</h2>
+
+<ol start="4">
   <li>
     <span class="publication-title">Early Prediction of Prolonged Respiratory Failure in Mechanically Ventilated ICU Patients</span>
     <span class="publication-authors">Sayak Chakrabarty, <a href="https://www.linkedin.com/in/wan-ting-liao/">Wan-Ting Liao</a>, <a href="https://orcid.org/0009-0003-3555-111X">Dema Palathingal</a>, <a href="https://www.linkedin.com/in/kaverichhikara">Kaveri Chhikara</a>, <a href="https://www.uchicagomedicine.org/find-a-physician/physician/william-parker">William Parker</a>, <a href="https://www.eecs.northwestern.edu/~choudhar/">Alok Choudhary</a>, <a href="https://www.feinberg.northwestern.edu/faculty-profiles/az/profile.html?xid=56060">Catherine Gao</a>, <a href="https://www.eecs.northwestern.edu/~ankitag/">Ankit Agrawal</a></span>
@@ -120,11 +129,6 @@ author_profile: true
     <span class="publication-title">SoftGeoTimeRec: Geometry and Time-Aware Attention for Sequential Recommendation</span>
     <span class="publication-authors">Sayak Chakrabarty, <a href="https://souradipp76.github.io/">Souradip Pal</a>, <a href="https://ibanerj750.github.io/">Imon Banerjee</a></span>
     <span class="publication-venue"><i><a href="https://bigdataieee.org/BigData2026/">IEEE International Conference on Big Data</a></i></span>
-  </li>
-  <li>
-    <span class="publication-title">Beyond Dense Attention: Probabilistic Hyperedge Masks and Geometry-Mixed Manifold Attention for Sequential Recommendation</span>
-    <span class="publication-authors">Sayak Chakrabarty, <a href="https://souradipp76.github.io/">Souradip Pal</a>, <a href="https://ibanerj750.github.io/">Imon Banerjee</a></span>
-    <span class="publication-venue"><i><a href="https://icpram.scitevents.org/Home.aspx">16th International Conference on Pattern Recognition Applications and Methods (ICPRAM)</a></i></span>
   </li>
   <li>
     <span class="publication-title">XNano: Using XAI to Explain How Preprocessing Affects Nanoparticle Image Classification</span>
