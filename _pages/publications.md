@@ -111,6 +111,7 @@ author_profile: true
     <span class="publication-authors">Sayak Chakrabarty, <a href="https://souradipp76.github.io/">Souradip Pal</a>, <a href="https://ibanerj750.github.io/">Imon Banerjee</a></span>
     <span class="publication-venue"><i><a href="https://icpram.scitevents.org/Home.aspx">16th International Conference on Pattern Recognition Applications and Methods (ICPRAM)</a></i></span>
   </li>
+</ol>
 
 <h2>2026</h2>
 
