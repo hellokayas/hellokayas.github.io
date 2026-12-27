@@ -132,7 +132,7 @@ author_profile: true
     <span class="publication-venue"><i><a href="https://bigdataieee.org/BigData2026/">IEEE International Conference on Big Data</a></i></span>
   </li>
   <li>
-    <span class="publication-title">XNano: Using XAI to Explain How Preprocessing Affects Nanoparticle Image Classification</span>
+    <span class="publication-title"><a href="https://ieeexplore.ieee.org/abstract/document/11828558">XNano: Using XAI to Explain How Preprocessing Affects Nanoparticle Image Classification</a></span>
     <span class="publication-authors">Sayak Chakrabarty, <a href="https://www.linkedin.com/in/youjia-li-560ba7148/">Youjia Li</a>, <a href="https://www.linkedin.com/in/carolin-wahl-ab246537a/">Carolin Wahl</a>, <a href="https://robertodosreis.com/">Roberto dos Reis</a>, <a href="https://users.eecs.northwestern.edu/~wkliao/">Wei-Keng Liao</a>, <a href="https://chemistry.northwestern.edu/people/faculty/profiles/chad-mirkin.html">Chad Mirkin</a>, <a href="https://chemistry.northwestern.edu/people/faculty/profiles/vinayak-p-dravid.html">Vinayak Dravid</a>, <a href="https://www.eecs.northwestern.edu/~choudhar/">Alok Choudhary</a> & <a href="https://www.eecs.northwestern.edu/~ankitag/">Ankit Agrawal</a></span>
     <span class="publication-venue"><i><a href="https://ictai.computer.org/2026/">The 38th IEEE International Conference on Tools with Artificial Intelligence (ICTAI)</a></i></span>
   </li>
