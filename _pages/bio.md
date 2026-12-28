@@ -145,6 +145,7 @@ Fun Projects
 
 * [A fast SVD algorithm](https://github.com/hellokayas/Some-Programming-Samples/blob/master/faster_SVD.py)
 * [Prophet Algorithm for Stock Price Prediction](https://github.com/hellokayas/Some-Programming-Samples/blob/master/Stock.ipynb)
+* [Jane Street Real-Time Market Data Forecasting](https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/overview); [My solution](https://hellokayas.github.io/Jane-Street-Real-Time-Market-Data-Forecasting/)
 
 References
 ======
